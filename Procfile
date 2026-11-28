@@ -1,1 +1,1 @@
-web: gunicorn -b :8080 app:
+web: gunicorn -b :8080 app:app
