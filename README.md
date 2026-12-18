@@ -1,5 +1,3 @@
 Hello
 welcome everyone..
-..
-__..
 
