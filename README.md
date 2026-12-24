@@ -1,3 +1,3 @@
 Hello
-welcome everyone..
+welcome everyone
 
